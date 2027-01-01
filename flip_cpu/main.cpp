@@ -39,7 +39,7 @@ struct Scene {
     float obstacleVelY = 0.0f;
     bool showParticles = true;
     bool showGrid = false;
-    int resolution = 100;
+    int resolution = 200;
     int numSubSteps = 1;
     FlipFluid* fluid = nullptr;
 };
@@ -353,7 +353,7 @@ int main(int argc, char** argv) {
             }
         }
 
-        int uiMouseY = w.height - mousePxY;
+	int uiMouseY = mousePxY;
         const int kPanelX = 10, kPanelY = 10, kPanelW = 160, kPanelH = 250;
         bool mouseOnPanel = (mousePxX >= kPanelX && mousePxX < kPanelX + kPanelW &&
                              uiMouseY >= kPanelY && uiMouseY < kPanelY + kPanelH);

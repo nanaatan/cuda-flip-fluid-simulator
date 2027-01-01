@@ -55,7 +55,7 @@ struct Scene {
     bool showGrid = false;
     bool showParticles = true;
     bool showObstacle = true;
-    int resolution = 100;
+    int resolution = 200;
 } scene;
 
 struct Telemetry {
@@ -353,7 +353,7 @@ int main(int argc, char** argv) {
             }
         }
 
-        int uiMouseY = w.height - mousePxY;
+	int uiMouseY = mousePxY;
         const int kPanelX = 10, kPanelY = 10, kPanelW = 160, kPanelH = 260;
         bool mouseOnPanel = (mousePxX >= kPanelX && mousePxX < kPanelX + kPanelW &&
                              uiMouseY >= kPanelY && uiMouseY < kPanelY + kPanelH);

@@ -1,15 +1,15 @@
 ====================================================================
-   LOG EKSPERIMEN PROFILING NSIGHT - 2026-06-03 07:53:55
+   LOG EKSPERIMEN PROFILING NSIGHT - 2026-06-03 13:11:10
 ====================================================================
 WARNING: Device-side CUDA Event completion trace is currently enabled.
          This may increase runtime overhead and the likelihood of false
          dependencies across CUDA Streams. If you wish to avoid this, please
          disable the feature with --cuda-event-trace=false.
-[BENCHMARK_CUDA_RESULT] res=200 T1=0.066ms T2=2.631ms T3=0.084ms T4=0.969ms T5=0.235ms T6=16.869ms T7=0.247ms T8=0.035ms T9=57.108ms T10=0.739ms T_total=79.611ms particles=76104
-[T10_OVERHEAD] res=200 T10=0.739ms T_total=79.611ms overhead=0.93%
+[BENCHMARK_CUDA_RESULT] res=200 T1=0.066ms T2=2.636ms T3=0.082ms T4=0.959ms T5=0.238ms T6=16.850ms T7=0.251ms T8=0.036ms T9=57.174ms T10=0.742ms T_total=79.662ms particles=76104
+[T10_OVERHEAD] res=200 T10=0.742ms T_total=79.662ms overhead=0.93%
 Collecting data...
-Generating '/tmp/nsys-report-1500.qdstrm'
-[1/8] [0%                          ] fluid_timeline_res200.nsys-rep[1/8] [0%                          ] fluid_timeline_res200.nsys-rep[1/8] [==19%                       ] fluid_timeline_res200.nsys-rep[1/8] [=17%                        ] fluid_timeline_res200.nsys-rep[1/8] [=15%                        ] fluid_timeline_res200.nsys-rep[1/8] [14%                         ] fluid_timeline_res200.nsys-rep[1/8] [12%                         ] fluid_timeline_res200.nsys-rep[1/8] [11%                         ] fluid_timeline_res200.nsys-rep[1/8] [10%                         ] fluid_timeline_res200.nsys-rep[1/8] [9%                          ] fluid_timeline_res200.nsys-rep[1/8] [8%                          ] fluid_timeline_res200.nsys-rep[1/8] [7%                          ] fluid_timeline_res200.nsys-rep[1/8] [6%                          ] fluid_timeline_res200.nsys-rep[1/8] [5%                          ] fluid_timeline_res200.nsys-rep[1/8] [5%                          ] fluid_timeline_res200.nsys-rep[1/8] [6%                          ] fluid_timeline_res200.nsys-rep[1/8] [7%                          ] fluid_timeline_res200.nsys-rep[1/8] [8%                          ] fluid_timeline_res200.nsys-rep[1/8] [9%                          ] fluid_timeline_res200.nsys-rep[1/8] [10%                         ] fluid_timeline_res200.nsys-rep[1/8] [11%                         ] fluid_timeline_res200.nsys-rep[1/8] [12%                         ] fluid_timeline_res200.nsys-rep[1/8] [13%                         ] fluid_timeline_res200.nsys-rep[1/8] [14%                         ] fluid_timeline_res200.nsys-rep[1/8] [=15%                        ] fluid_timeline_res200.nsys-rep[1/8] [=16%                        ] fluid_timeline_res200.nsys-rep[1/8] [=17%                        ] fluid_timeline_res200.nsys-rep[1/8] [==18%                       ] fluid_timeline_res200.nsys-rep[1/8] [==19%                       ] fluid_timeline_res200.nsys-rep[1/8] [==20%                       ] fluid_timeline_res200.nsys-rep[1/8] [==21%                       ] fluid_timeline_res200.nsys-rep[1/8] [===22%                      ] fluid_timeline_res200.nsys-rep[1/8] [===23%                      ] fluid_timeline_res200.nsys-rep[1/8] [===24%                      ] fluid_timeline_res200.nsys-rep[1/8] [====25%                     ] fluid_timeline_res200.nsys-rep[1/8] [====26%                     ] fluid_timeline_res200.nsys-rep[1/8] [====27%                     ] fluid_timeline_res200.nsys-rep[1/8] [====28%                     ] fluid_timeline_res200.nsys-rep[1/8] [=====29%                    ] fluid_timeline_res200.nsys-rep[1/8] [=====30%                    ] fluid_timeline_res200.nsys-rep[1/8] [=====31%                    ] fluid_timeline_res200.nsys-rep[1/8] [=====32%                    ] fluid_timeline_res200.nsys-rep[1/8] [======33%                   ] fluid_timeline_res200.nsys-rep[1/8] [======34%                   ] fluid_timeline_res200.nsys-rep[1/8] [======35%                   ] fluid_timeline_res200.nsys-rep[1/8] [=======36%                  ] fluid_timeline_res200.nsys-rep[1/8] [=======37%                  ] fluid_timeline_res200.nsys-rep[1/8] [=======38%                  ] fluid_timeline_res200.nsys-rep[1/8] [=======39%                  ] fluid_timeline_res200.nsys-rep[1/8] [========40%                 ] fluid_timeline_res200.nsys-rep[1/8] [========41%                 ] fluid_timeline_res200.nsys-rep[1/8] [========42%                 ] fluid_timeline_res200.nsys-rep[1/8] [=========43%                ] fluid_timeline_res200.nsys-rep[1/8] [=========44%                ] fluid_timeline_res200.nsys-rep[1/8] [=========45%                ] fluid_timeline_res200.nsys-rep[1/8] [=========46%                ] fluid_timeline_res200.nsys-rep[1/8] [==========47%               ] fluid_timeline_res200.nsys-rep[1/8] [==========48%               ] fluid_timeline_res200.nsys-rep[1/8] [==========49%               ] fluid_timeline_res200.nsys-rep[1/8] [===========50%              ] fluid_timeline_res200.nsys-rep[1/8] [===========51%              ] fluid_timeline_res200.nsys-rep[1/8] [===========52%              ] fluid_timeline_res200.nsys-rep[1/8] [===========53%              ] fluid_timeline_res200.nsys-rep[1/8] [============54%             ] fluid_timeline_res200.nsys-rep[1/8] [============55%             ] fluid_timeline_res200.nsys-rep[1/8] [============56%             ] fluid_timeline_res200.nsys-rep[1/8] [============57%             ] fluid_timeline_res200.nsys-rep[1/8] [=============58%            ] fluid_timeline_res200.nsys-rep[1/8] [=============59%            ] fluid_timeline_res200.nsys-rep[1/8] [=============60%            ] fluid_timeline_res200.nsys-rep[1/8] [==============61%           ] fluid_timeline_res200.nsys-rep[1/8] [==============62%           ] fluid_timeline_res200.nsys-rep[1/8] [==============63%           ] fluid_timeline_res200.nsys-rep[1/8] [==============64%           ] fluid_timeline_res200.nsys-rep[1/8] [===============65%          ] fluid_timeline_res200.nsys-rep[1/8] [===============66%          ] fluid_timeline_res200.nsys-rep[1/8] [===============67%          ] fluid_timeline_res200.nsys-rep[1/8] [================68%         ] fluid_timeline_res200.nsys-rep[1/8] [================69%         ] fluid_timeline_res200.nsys-rep[1/8] [================70%         ] fluid_timeline_res200.nsys-rep[1/8] [================71%         ] fluid_timeline_res200.nsys-rep[1/8] [=================72%        ] fluid_timeline_res200.nsys-rep[1/8] [=================73%        ] fluid_timeline_res200.nsys-rep[1/8] [=================74%        ] fluid_timeline_res200.nsys-rep[1/8] [==================75%       ] fluid_timeline_res200.nsys-rep[1/8] [========================100%] fluid_timeline_res200.nsys-rep[1/8] [========================100%] fluid_timeline_res200.nsys-rep
+Generating '/tmp/nsys-report-d91f.qdstrm'
+[1/8] [0%                          ] fluid_timeline_res200.nsys-rep[1/8] [0%                          ] fluid_timeline_res200.nsys-rep[1/8] [===23%                      ] fluid_timeline_res200.nsys-rep[1/8] [==19%                       ] fluid_timeline_res200.nsys-rep[1/8] [=17%                        ] fluid_timeline_res200.nsys-rep[1/8] [=15%                        ] fluid_timeline_res200.nsys-rep[1/8] [14%                         ] fluid_timeline_res200.nsys-rep[1/8] [12%                         ] fluid_timeline_res200.nsys-rep[1/8] [11%                         ] fluid_timeline_res200.nsys-rep[1/8] [10%                         ] fluid_timeline_res200.nsys-rep[1/8] [9%                          ] fluid_timeline_res200.nsys-rep[1/8] [8%                          ] fluid_timeline_res200.nsys-rep[1/8] [7%                          ] fluid_timeline_res200.nsys-rep[1/8] [6%                          ] fluid_timeline_res200.nsys-rep[1/8] [5%                          ] fluid_timeline_res200.nsys-rep[1/8] [5%                          ] fluid_timeline_res200.nsys-rep[1/8] [6%                          ] fluid_timeline_res200.nsys-rep[1/8] [7%                          ] fluid_timeline_res200.nsys-rep[1/8] [8%                          ] fluid_timeline_res200.nsys-rep[1/8] [9%                          ] fluid_timeline_res200.nsys-rep[1/8] [10%                         ] fluid_timeline_res200.nsys-rep[1/8] [11%                         ] fluid_timeline_res200.nsys-rep[1/8] [12%                         ] fluid_timeline_res200.nsys-rep[1/8] [13%                         ] fluid_timeline_res200.nsys-rep[1/8] [14%                         ] fluid_timeline_res200.nsys-rep[1/8] [=15%                        ] fluid_timeline_res200.nsys-rep[1/8] [=16%                        ] fluid_timeline_res200.nsys-rep[1/8] [=17%                        ] fluid_timeline_res200.nsys-rep[1/8] [==18%                       ] fluid_timeline_res200.nsys-rep[1/8] [==19%                       ] fluid_timeline_res200.nsys-rep[1/8] [==20%                       ] fluid_timeline_res200.nsys-rep[1/8] [==21%                       ] fluid_timeline_res200.nsys-rep[1/8] [===22%                      ] fluid_timeline_res200.nsys-rep[1/8] [===23%                      ] fluid_timeline_res200.nsys-rep[1/8] [===24%                      ] fluid_timeline_res200.nsys-rep[1/8] [====25%                     ] fluid_timeline_res200.nsys-rep[1/8] [====26%                     ] fluid_timeline_res200.nsys-rep[1/8] [====27%                     ] fluid_timeline_res200.nsys-rep[1/8] [====28%                     ] fluid_timeline_res200.nsys-rep[1/8] [=====29%                    ] fluid_timeline_res200.nsys-rep[1/8] [=====30%                    ] fluid_timeline_res200.nsys-rep[1/8] [=====31%                    ] fluid_timeline_res200.nsys-rep[1/8] [=====32%                    ] fluid_timeline_res200.nsys-rep[1/8] [======33%                   ] fluid_timeline_res200.nsys-rep[1/8] [======34%                   ] fluid_timeline_res200.nsys-rep[1/8] [======35%                   ] fluid_timeline_res200.nsys-rep[1/8] [=======36%                  ] fluid_timeline_res200.nsys-rep[1/8] [=======37%                  ] fluid_timeline_res200.nsys-rep[1/8] [=======38%                  ] fluid_timeline_res200.nsys-rep[1/8] [=======39%                  ] fluid_timeline_res200.nsys-rep[1/8] [========40%                 ] fluid_timeline_res200.nsys-rep[1/8] [========41%                 ] fluid_timeline_res200.nsys-rep[1/8] [========42%                 ] fluid_timeline_res200.nsys-rep[1/8] [=========43%                ] fluid_timeline_res200.nsys-rep[1/8] [=========44%                ] fluid_timeline_res200.nsys-rep[1/8] [=========45%                ] fluid_timeline_res200.nsys-rep[1/8] [=========46%                ] fluid_timeline_res200.nsys-rep[1/8] [==========47%               ] fluid_timeline_res200.nsys-rep[1/8] [==========48%               ] fluid_timeline_res200.nsys-rep[1/8] [==========49%               ] fluid_timeline_res200.nsys-rep[1/8] [===========50%              ] fluid_timeline_res200.nsys-rep[1/8] [===========51%              ] fluid_timeline_res200.nsys-rep[1/8] [===========52%              ] fluid_timeline_res200.nsys-rep[1/8] [===========53%              ] fluid_timeline_res200.nsys-rep[1/8] [============54%             ] fluid_timeline_res200.nsys-rep[1/8] [============55%             ] fluid_timeline_res200.nsys-rep[1/8] [============56%             ] fluid_timeline_res200.nsys-rep[1/8] [============57%             ] fluid_timeline_res200.nsys-rep[1/8] [=============58%            ] fluid_timeline_res200.nsys-rep[1/8] [=============59%            ] fluid_timeline_res200.nsys-rep[1/8] [=============60%            ] fluid_timeline_res200.nsys-rep[1/8] [==============61%           ] fluid_timeline_res200.nsys-rep[1/8] [==============62%           ] fluid_timeline_res200.nsys-rep[1/8] [==============63%           ] fluid_timeline_res200.nsys-rep[1/8] [==============64%           ] fluid_timeline_res200.nsys-rep[1/8] [===============65%          ] fluid_timeline_res200.nsys-rep[1/8] [===============66%          ] fluid_timeline_res200.nsys-rep[1/8] [===============67%          ] fluid_timeline_res200.nsys-rep[1/8] [================68%         ] fluid_timeline_res200.nsys-rep[1/8] [================69%         ] fluid_timeline_res200.nsys-rep[1/8] [================70%         ] fluid_timeline_res200.nsys-rep[1/8] [================71%         ] fluid_timeline_res200.nsys-rep[1/8] [=================72%        ] fluid_timeline_res200.nsys-rep[1/8] [=================73%        ] fluid_timeline_res200.nsys-rep[1/8] [=================74%        ] fluid_timeline_res200.nsys-rep[1/8] [==================75%       ] fluid_timeline_res200.nsys-rep[1/8] [========================100%] fluid_timeline_res200.nsys-rep[1/8] [========================100%] fluid_timeline_res200.nsys-rep
 [2/8] [0%                          ] fluid_timeline_res200.sqlite[2/8] [1%                          ] fluid_timeline_res200.sqlite[2/8] [2%                          ] fluid_timeline_res200.sqlite[2/8] [3%                          ] fluid_timeline_res200.sqlite[2/8] [4%                          ] fluid_timeline_res200.sqlite[2/8] [5%                          ] fluid_timeline_res200.sqlite[2/8] [6%                          ] fluid_timeline_res200.sqlite[2/8] [7%                          ] fluid_timeline_res200.sqlite[2/8] [8%                          ] fluid_timeline_res200.sqlite[2/8] [9%                          ] fluid_timeline_res200.sqlite[2/8] [10%                         ] fluid_timeline_res200.sqlite[2/8] [11%                         ] fluid_timeline_res200.sqlite[2/8] [12%                         ] fluid_timeline_res200.sqlite[2/8] [13%                         ] fluid_timeline_res200.sqlite[2/8] [14%                         ] fluid_timeline_res200.sqlite[2/8] [=15%                        ] fluid_timeline_res200.sqlite[2/8] [=16%                        ] fluid_timeline_res200.sqlite[2/8] [=17%                        ] fluid_timeline_res200.sqlite[2/8] [==18%                       ] fluid_timeline_res200.sqlite[2/8] [==19%                       ] fluid_timeline_res200.sqlite[2/8] [==20%                       ] fluid_timeline_res200.sqlite[2/8] [==21%                       ] fluid_timeline_res200.sqlite[2/8] [===22%                      ] fluid_timeline_res200.sqlite[2/8] [===23%                      ] fluid_timeline_res200.sqlite[2/8] [===24%                      ] fluid_timeline_res200.sqlite[2/8] [====25%                     ] fluid_timeline_res200.sqlite[2/8] [====26%                     ] fluid_timeline_res200.sqlite[2/8] [====27%                     ] fluid_timeline_res200.sqlite[2/8] [====28%                     ] fluid_timeline_res200.sqlite[2/8] [=====29%                    ] fluid_timeline_res200.sqlite[2/8] [=====30%                    ] fluid_timeline_res200.sqlite[2/8] [=====31%                    ] fluid_timeline_res200.sqlite[2/8] [=====32%                    ] fluid_timeline_res200.sqlite[2/8] [======33%                   ] fluid_timeline_res200.sqlite[2/8] [======34%                   ] fluid_timeline_res200.sqlite[2/8] [======35%                   ] fluid_timeline_res200.sqlite[2/8] [=======36%                  ] fluid_timeline_res200.sqlite[2/8] [=======37%                  ] fluid_timeline_res200.sqlite[2/8] [=======38%                  ] fluid_timeline_res200.sqlite[2/8] [=======39%                  ] fluid_timeline_res200.sqlite[2/8] [========40%                 ] fluid_timeline_res200.sqlite[2/8] [========41%                 ] fluid_timeline_res200.sqlite[2/8] [========42%                 ] fluid_timeline_res200.sqlite[2/8] [=========43%                ] fluid_timeline_res200.sqlite[2/8] [=========44%                ] fluid_timeline_res200.sqlite[2/8] [=========45%                ] fluid_timeline_res200.sqlite[2/8] [=========46%                ] fluid_timeline_res200.sqlite[2/8] [==========47%               ] fluid_timeline_res200.sqlite[2/8] [==========48%               ] fluid_timeline_res200.sqlite[2/8] [==========49%               ] fluid_timeline_res200.sqlite[2/8] [===========50%              ] fluid_timeline_res200.sqlite[2/8] [===========51%              ] fluid_timeline_res200.sqlite[2/8] [===========52%              ] fluid_timeline_res200.sqlite[2/8] [===========53%              ] fluid_timeline_res200.sqlite[2/8] [============54%             ] fluid_timeline_res200.sqlite[2/8] [============55%             ] fluid_timeline_res200.sqlite[2/8] [============56%             ] fluid_timeline_res200.sqlite[2/8] [============57%             ] fluid_timeline_res200.sqlite[2/8] [=============58%            ] fluid_timeline_res200.sqlite[2/8] [=============59%            ] fluid_timeline_res200.sqlite[2/8] [=============60%            ] fluid_timeline_res200.sqlite[2/8] [==============61%           ] fluid_timeline_res200.sqlite[2/8] [==============62%           ] fluid_timeline_res200.sqlite[2/8] [==============63%           ] fluid_timeline_res200.sqlite[2/8] [==============64%           ] fluid_timeline_res200.sqlite[2/8] [===============65%          ] fluid_timeline_res200.sqlite[2/8] [===============66%          ] fluid_timeline_res200.sqlite[2/8] [===============67%          ] fluid_timeline_res200.sqlite[2/8] [================68%         ] fluid_timeline_res200.sqlite[2/8] [================69%         ] fluid_timeline_res200.sqlite[2/8] [================70%         ] fluid_timeline_res200.sqlite[2/8] [================71%         ] fluid_timeline_res200.sqlite[2/8] [=================72%        ] fluid_timeline_res200.sqlite[2/8] [=================73%        ] fluid_timeline_res200.sqlite[2/8] [=================74%        ] fluid_timeline_res200.sqlite[2/8] [==================75%       ] fluid_timeline_res200.sqlite[2/8] [==================76%       ] fluid_timeline_res200.sqlite[2/8] [==================77%       ] fluid_timeline_res200.sqlite[2/8] [==================78%       ] fluid_timeline_res200.sqlite[2/8] [===================79%      ] fluid_timeline_res200.sqlite[2/8] [===================80%      ] fluid_timeline_res200.sqlite[2/8] [===================81%      ] fluid_timeline_res200.sqlite[2/8] [===================82%      ] fluid_timeline_res200.sqlite[2/8] [====================83%     ] fluid_timeline_res200.sqlite[2/8] [====================84%     ] fluid_timeline_res200.sqlite[2/8] [====================85%     ] fluid_timeline_res200.sqlite[2/8] [=====================86%    ] fluid_timeline_res200.sqlite[2/8] [=====================87%    ] fluid_timeline_res200.sqlite[2/8] [=====================88%    ] fluid_timeline_res200.sqlite[2/8] [=====================89%    ] fluid_timeline_res200.sqlite[2/8] [======================90%   ] fluid_timeline_res200.sqlite[2/8] [======================91%   ] fluid_timeline_res200.sqlite[2/8] [======================92%   ] fluid_timeline_res200.sqlite[2/8] [=======================93%  ] fluid_timeline_res200.sqlite[2/8] [=======================94%  ] fluid_timeline_res200.sqlite[2/8] [=======================95%  ] fluid_timeline_res200.sqlite[2/8] [=======================96%  ] fluid_timeline_res200.sqlite[2/8] [========================97% ] fluid_timeline_res200.sqlite[2/8] [========================98% ] fluid_timeline_res200.sqlite[2/8] [========================99% ] fluid_timeline_res200.sqlite[2/8] [========================100%] fluid_timeline_res200.sqlite[2/8] [========================100%] fluid_timeline_res200.sqlite
 SKIPPED: /home/lynaten/Projects/cuda-flip-fluid-simulator/fluid_timeline_res200.sqlite does not contain NV Tools Extension (NVTX) data.
 [3/8] Executing 'nvtx_sum' stats report
@@ -17,103 +17,103 @@ SKIPPED: /home/lynaten/Projects/cuda-flip-fluid-simulator/fluid_timeline_res200.
 
  Time (%)  Total Time (ns)  Num Calls    Avg (ns)       Med (ns)      Min (ns)     Max (ns)    StdDev (ns)            Name         
  --------  ---------------  ---------  -------------  -------------  -----------  -----------  ------------  ----------------------
-     63.1  149,890,535,906      8,107   18,489,026.3   10,075,665.0        1,001  246,635,187  27,480,454.1  poll                  
-     22.1   52,512,661,641        105  500,120,587.1  500,057,675.0  500,041,726  500,544,707     129,711.6  pthread_cond_timedwait
-     14.7   34,837,176,543      2,712   12,845,566.6    3,374,209.5        1,563   31,229,822  11,890,912.7  writev                
-      0.1      202,632,616      1,169      173,338.4       20,799.0        1,012    7,514,462     446,310.5  ioctl                 
-      0.0       23,798,407         71      335,188.8      437,639.0       19,676      797,573     278,464.2  pthread_rwlock_wrlock 
-      0.0        4,980,180         64       77,815.3       11,697.0        4,698    1,901,919     246,997.4  mmap64                
-      0.0        3,545,242      1,684        2,105.3        1,583.0        1,001       73,467       2,133.9  recvmsg               
-      0.0        1,953,033         10      195,303.3       68,568.5       39,694      994,401     308,854.1  sem_timedwait         
-      0.0        1,866,417        661        2,823.6        2,715.0        2,255        8,796         474.7  ppoll                 
-      0.0        1,541,925         64       24,092.6       23,299.0        1,433       52,318       7,445.5  pthread_rwlock_rdlock 
-      0.0        1,517,140         19       79,849.5       14,888.0        4,659      445,474     129,648.5  munmap                
-      0.0          906,086        167        5,425.7        1,322.0        1,001       38,762       9,510.5  read                  
-      0.0          595,610         97        6,140.3        4,779.0        2,675       20,538       3,354.6  open64                
-      0.0          459,644        174        2,641.6        1,653.5        1,102       76,613       6,427.7  recv                  
-      0.0          417,103        123        3,391.1        2,114.0        2,043       52,498       5,455.7  open                  
-      0.0          407,122          4      101,780.5       82,650.0       65,522      176,300      51,309.1  pthread_create        
-      0.0          240,977         43        5,604.1        4,328.0        1,362       18,074       3,953.1  fopen                 
-      0.0          221,673         18       12,315.2        7,093.5        2,565      100,167      22,081.0  mmap                  
-      0.0          183,097         29        6,313.7        7,794.0        1,202       15,789       3,839.3  fclose                
-      0.0          101,841          6       16,973.5       16,285.5       15,259       20,798       2,182.9  pthread_mutex_lock    
-      0.0           98,453          2       49,226.5       49,226.5       13,174       85,279      50,985.9  openat                
-      0.0           94,136          1       94,136.0       94,136.0       94,136       94,136           0.0  pthread_cond_wait     
-      0.0           87,375         11        7,943.2        5,962.0        1,933       24,606       6,503.9  fread                 
-      0.0           59,632          1       59,632.0       59,632.0       59,632       59,632           0.0  fgets                 
-      0.0           50,625          4       12,656.3        9,543.0        2,284       29,255      11,594.8  connect               
-      0.0           40,384         11        3,671.3        3,577.0        1,533        6,973       1,631.1  sendmsg               
-      0.0           38,162          4        9,540.5        8,325.5        5,951       15,560       4,479.1  mprotect              
-      0.0           36,688          6        6,114.7        6,076.0        3,947        8,967       2,211.8  socket                
-      0.0           29,514          3        9,838.0        8,465.0        6,762       14,287       3,945.9  socketpair            
-      0.0           27,022          4        6,755.5        7,494.5        2,405        9,628       3,119.8  pipe2                 
-      0.0           19,015         11        1,728.6        1,613.0        1,222        2,405         448.3  write                 
-      0.0           15,770          5        3,154.0        1,813.0        1,142        8,977       3,277.9  pthread_cond_broadcast
-      0.0           11,542          7        1,648.9        1,413.0        1,142        3,466         824.8  fcntl                 
-      0.0            9,618          4        2,404.5        2,665.0        1,362        2,926         707.0  send                  
-      0.0            5,952          1        5,952.0        5,952.0        5,952        5,952           0.0  posix_fallocate       
-      0.0            5,310          2        2,655.0        2,655.0        1,062        4,248       2,252.8  lockf                 
-      0.0            5,189          2        2,594.5        2,594.5        1,172        4,017       2,011.7  fflush                
-      0.0            3,647          2        1,823.5        1,823.5        1,383        2,264         623.0  fwrite                
-      0.0            2,905          1        2,905.0        2,905.0        2,905        2,905           0.0  ftruncate             
-      0.0            2,775          1        2,775.0        2,775.0        2,775        2,775           0.0  shutdown              
-      0.0            1,743          1        1,743.0        1,743.0        1,743        1,743           0.0  bind                  
-      0.0            1,613          1        1,613.0        1,613.0        1,613        1,613           0.0  fcntl64               
+     63.1  149,800,201,084      8,157   18,364,619.5   10,075,994.0        1,001  244,602,417  27,422,675.7  poll                  
+     22.1   52,512,233,058        105  500,116,505.3  500,076,132.0  500,033,131  500,742,244     120,762.4  pthread_cond_timedwait
+     14.6   34,757,553,329      2,712   12,816,207.0    3,420,272.0        1,533   29,448,407  11,627,976.4  writev                
+      0.1      201,872,463      1,163      173,579.1       20,860.0        1,002    7,024,299     436,523.0  ioctl                 
+      0.0       21,352,581         65      328,501.2      370,266.0       17,783      813,178     280,036.7  pthread_rwlock_wrlock 
+      0.0        4,962,919         64       77,545.6       10,139.5        4,679    1,906,853     247,898.8  mmap64                
+      0.0        3,814,670      1,812        2,105.2        1,713.0        1,001       30,737       1,423.8  recvmsg               
+      0.0        1,916,411        661        2,899.3        2,765.0        2,244       11,752         723.3  ppoll                 
+      0.0        1,763,383         10      176,338.3       49,768.5       40,967      889,812     285,727.3  sem_timedwait         
+      0.0        1,672,905         19       88,047.6       15,139.0        4,558      459,804     145,414.0  munmap                
+      0.0        1,354,044         61       22,197.4       22,231.0        1,543       38,612       7,337.7  pthread_rwlock_rdlock 
+      0.0          985,203        206        4,782.5        1,342.0        1,002       35,066       8,647.2  read                  
+      0.0          559,015         97        5,763.0        4,869.0        2,484       17,002       2,813.3  open64                
+      0.0          494,842        171        2,893.8        1,272.0        1,112      105,929       8,565.0  recv                  
+      0.0          443,723          4      110,930.8       92,178.0       82,134      177,233      45,076.7  pthread_create        
+      0.0          368,123        121        3,042.3        2,214.0        2,084       16,271       1,984.3  open                  
+      0.0          230,182         43        5,353.1        4,448.0        1,332       15,229       3,422.1  fopen                 
+      0.0          225,753         18       12,541.8        7,960.5        2,484       99,457      21,920.3  mmap                  
+      0.0          184,463         29        6,360.8        7,715.0        1,282       15,299       3,870.1  fclose                
+      0.0          118,753          1      118,753.0      118,753.0      118,753      118,753           0.0  pthread_cond_wait     
+      0.0           90,088          2       45,044.0       45,044.0       18,915       71,173      36,952.0  openat                
+      0.0           81,202         11        7,382.0        5,510.0        2,104       15,579       4,583.6  fread                 
+      0.0           73,527          4       18,381.8       16,485.5       15,669       24,887       4,354.9  pthread_mutex_lock    
+      0.0           59,792          1       59,792.0       59,792.0       59,792       59,792           0.0  fgets                 
+      0.0           50,936          6        8,489.3        7,399.0        3,386       17,914       5,389.5  socket                
+      0.0           44,283         11        4,025.7        3,446.0        2,394        6,673       1,432.0  sendmsg               
+      0.0           33,964          5        6,792.8        4,629.0        1,273       14,798       5,590.6  connect               
+      0.0           33,202          4        8,300.5        8,370.5        6,272       10,189       1,701.9  mprotect              
+      0.0           31,951          9        3,550.1        1,542.0        1,012       16,331       4,918.9  pthread_cond_broadcast
+      0.0           29,556          3        9,852.0        8,706.0        7,404       13,446       3,179.8  socketpair            
+      0.0           24,838          4        6,209.5        6,327.0        2,425        9,759       3,020.2  pipe2                 
+      0.0           22,172          9        2,463.6        1,993.0        1,193        7,003       1,797.7  fcntl                 
+      0.0           18,678         11        1,698.0        1,563.0        1,223        2,615         463.0  write                 
+      0.0           11,841          4        2,960.3        2,885.0        1,913        4,158         921.9  send                  
+      0.0            5,891          1        5,891.0        5,891.0        5,891        5,891           0.0  posix_fallocate       
+      0.0            5,500          2        2,750.0        2,750.0        1,252        4,248       2,118.5  fflush                
+      0.0            4,809          2        2,404.5        2,404.5        1,082        3,727       1,870.3  lockf                 
+      0.0            3,947          2        1,973.5        1,973.5        1,412        2,535         794.1  fwrite                
+      0.0            3,146          1        3,146.0        3,146.0        3,146        3,146           0.0  ftruncate             
+      0.0            2,715          1        2,715.0        2,715.0        2,715        2,715           0.0  shutdown              
+      0.0            1,964          1        1,964.0        1,964.0        1,964        1,964           0.0  bind                  
+      0.0            1,032          1        1,032.0        1,032.0        1,032        1,032           0.0  fcntl64               
 
 [5/8] Executing 'cuda_api_sum' stats report
 
  Time (%)  Total Time (ns)  Num Calls   Avg (ns)     Med (ns)    Min (ns)   Max (ns)   StdDev (ns)               Name             
  --------  ---------------  ---------  -----------  -----------  ---------  ---------  -----------  ------------------------------
-     82.1   11,894,013,679     21,152    562,311.5     53,550.5        621  3,914,816  1,149,185.1  cudaEventSynchronize          
-     11.5    1,659,503,704    582,342      2,849.7      2,635.0      2,304  1,640,590      6,324.9  cudaLaunchKernel              
-      2.7      389,320,210     21,819     17,843.2      4,358.0      3,307    313,967     31,534.9  cudaMemcpy                    
-      2.2      323,861,888      9,254     34,997.0     13,565.0      8,095    327,323     74,588.4  cudaMemcpyFromSymbol          
-      1.0      150,175,959     43,626      3,442.3      3,046.0      2,215    806,449      6,290.7  cudaEventRecord               
-      0.3       36,573,150      7,940      4,606.2      3,977.0      2,655     28,453      2,487.7  cudaMemset                    
-      0.1       13,440,464        662     20,302.8     11,040.0      6,452  5,571,105    216,083.9  cudaGraphicsMapResources      
-      0.1       11,370,718        662     17,176.3     16,656.0     13,505     47,549      3,087.4  cudaGraphicsUnmapResources    
-      0.0        1,107,222          2    553,611.0    553,611.0    290,554    816,668    372,018.8  cudaGraphicsGLRegisterBuffer  
-      0.0        1,005,752          1  1,005,752.0  1,005,752.0  1,005,752  1,005,752          0.0  cudaMemcpyToSymbol            
-      0.0          605,864          2    302,932.0    302,932.0    134,933    470,931    237,586.5  cudaGraphicsUnregisterResource
-      0.0          266,887         22     12,131.2      2,084.0      1,643     87,594     24,981.6  cudaMalloc                    
-      0.0          243,170         21     11,579.5      2,775.0      1,833    114,254     27,254.2  cudaFree                      
-      0.0           12,234          8      1,529.3        897.0        531      6,532      2,032.3  cudaEventDestroy              
-      0.0           11,099         10      1,109.9        391.0        320      7,283      2,174.1  cudaEventCreate               
-      0.0            2,134          1      2,134.0      2,134.0      2,134      2,134          0.0  cuModuleGetLoadingMode        
+     82.0   11,861,831,803     21,152    560,790.1     55,294.0        711  3,894,458  1,144,635.5  cudaEventSynchronize          
+     11.5    1,668,396,381    582,342      2,865.0      2,675.0      2,324  1,932,001      6,359.7  cudaLaunchKernel              
+      2.7      391,651,956     21,819     17,950.0      4,398.0      3,376    313,028     31,648.6  cudaMemcpy                    
+      2.2      323,341,163      9,254     34,940.7     13,555.0      8,335    324,941     74,315.1  cudaMemcpyFromSymbol          
+      1.1      159,937,249     43,626      3,666.1      3,096.0      2,264    824,639      7,634.6  cudaEventRecord               
+      0.3       36,260,972      7,940      4,566.9      3,998.0      2,585     30,037      2,254.7  cudaMemset                    
+      0.1       14,601,311        662     22,056.4     11,742.5      7,264  6,030,902    233,919.6  cudaGraphicsMapResources      
+      0.1       10,667,758        662     16,114.4     15,384.0     13,335     83,236      4,190.3  cudaGraphicsUnmapResources    
+      0.0        1,098,273          2    549,136.5    549,136.5    290,786    807,487    365,362.8  cudaGraphicsGLRegisterBuffer  
+      0.0        1,033,692          1  1,033,692.0  1,033,692.0  1,033,692  1,033,692          0.0  cudaMemcpyToSymbol            
+      0.0          641,135          2    320,567.5    320,567.5    150,803    490,332    240,083.3  cudaGraphicsUnregisterResource
+      0.0          271,563         22     12,343.8      1,974.0      1,583     85,701     26,250.3  cudaMalloc                    
+      0.0          238,115         21     11,338.8      2,755.0      1,663    111,740     26,842.3  cudaFree                      
+      0.0           19,816          8      2,477.0      1,071.5        471     12,694      4,144.8  cudaEventDestroy              
+      0.0           10,198         10      1,019.8        426.0        310      6,312      1,864.2  cudaEventCreate               
+      0.0            1,984          1      1,984.0      1,984.0      1,984      1,984          0.0  cuModuleGetLoadingMode        
 
 [6/8] Executing 'cuda_gpu_kern_sum' stats report
 
  Time (%)  Total Time (ns)  Instances  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
  --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
-     81.3   10,422,921,545    528,800   19,710.5   19,584.0    17,600    25,696        832.1  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, flo…
-     10.3    1,320,780,993      5,288  249,769.5  273,970.5    55,425   350,722     79,012.4  separate_kernel(const float *, const float *, float *, float *, float *, float *, float *, int *, i…
-      3.5      451,697,331      5,288   85,419.3   91,073.0    25,472    94,880     12,446.6  p2gScatter_kernel(float *, float *, const float *, const float *, const float *, int, int, float, f…
-      1.0      133,360,210      5,288   25,219.4   26,016.0    10,624    37,600      7,039.5  g2pGather_kernel(float *, const float *, const float *, const float *, const float *, const int *, …
-      0.9      117,724,996      2,644   44,525.3   47,265.0    14,240    50,144      6,245.3  updateParticleDensity_kernel(float *, const float *, const float *, int, float, float, int, int)    
-      0.6       70,568,485      2,644   26,690.0   28,769.0     9,248    31,648      4,774.1  scatter_kernel(float *, float *, int *, int *, int)                                                 
-      0.3       42,179,680      2,644   15,953.0   16,256.0     8,161    17,472      1,274.4  classifyCellsB_kernel(int *, const float *, const float *, int, float, int, int)                    
-      0.3       36,302,344      2,644   13,730.1   13,760.0    11,552    15,680        987.3  handleCollisions_kernel(float *, float *, float *, float *, float, float, float, float, float, int) 
-      0.3       34,649,480      2,644   13,104.9   13,728.0     6,624    14,432      1,436.8  histogram_kernel(float *, float *, int *, int)                                                      
-      0.2       31,564,322      2,644   11,938.1   11,936.0    10,848    12,736        246.1  savePrevVelocities_kernel(float *, float *, float *, float *, float *, float *, int)                
-      0.2       29,113,574      2,644   11,011.2    9,473.0     8,064    16,768      2,922.7  integrateParticles_kernel(float *, float *, float *, float *, float, float, int)                    
-      0.2       28,398,401      1,322   21,481.4   21,600.0    17,857    24,096      1,269.6  updateParticleColors_kernel(float *, float *, float *, const float *, const float *, const float *,…
-      0.2       24,707,493      5,288    4,672.4    4,672.0     3,968     5,568        249.5  p2gNormalize_kernel(float *, const float *, int)                                                    
-      0.2       21,615,940      2,644    8,175.5    8,160.0     7,616     9,184        247.2  void cub::CUB_200802_SM_860::DeviceScanKernel<cub::CUB_200802_SM_860::detail::scan::policy_hub<int,…
-      0.1       17,502,290      2,644    6,619.6    6,593.0     6,432     6,945         91.7  restoreSolidCells_kernel(float *, float *, const float *, const float *, const int *, int, int)     
-      0.1       13,448,341      2,644    5,086.4    5,088.5     4,544     5,600        165.7  classifyCellsA_kernel(int *, const float *, int)                                                    
-      0.1        9,762,224      1,322    7,384.4    7,424.0     6,656     8,128        278.8  updateCellColors_kernel(float *, const int *, const float *, float, int)                            
-      0.0        4,849,385        661    7,336.4    7,360.0     6,624     8,000        248.5  carveObstacle_kernel(float *, float *, float *, float, float, float, float, float)                  
-      0.0        4,004,072      2,644    1,514.4    1,504.0     1,472     1,601         28.3  void cub::CUB_200802_SM_860::DeviceScanInitKernel<cub::CUB_200802_SM_860::ScanTileState<int, (bool)…
-      0.0            9,152          1    9,152.0    9,152.0     9,152     9,152          0.0  computeRestDensity_kernel(const float *, const int *, float *, int *, int)                          
+     81.3   10,411,880,113    528,800   19,689.6   19,552.0    17,440    26,464        827.3  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, flo…
+     10.3    1,324,908,332      5,288  250,550.0  274,036.0    55,553   347,556     77,083.4  separate_kernel(const float *, const float *, float *, float *, float *, float *, float *, int *, i…
+      3.5      448,079,318      5,288   84,735.1   89,921.0    25,184    92,737     12,051.8  p2gScatter_kernel(float *, float *, const float *, const float *, const float *, int, int, float, f…
+      1.1      134,472,967      5,288   25,429.8   26,112.0    10,624    37,600      7,206.7  g2pGather_kernel(float *, const float *, const float *, const float *, const float *, const int *, …
+      0.9      116,733,143      2,644   44,150.2   46,625.0    14,336    48,865      6,042.3  updateParticleDensity_kernel(float *, const float *, const float *, int, float, float, int, int)    
+      0.5       70,346,382      2,644   26,606.0   28,577.0     9,056    31,265      4,681.9  scatter_kernel(float *, float *, int *, int *, int)                                                 
+      0.3       42,105,874      2,644   15,925.1   16,096.0     8,256    17,985      1,324.0  classifyCellsB_kernel(int *, const float *, const float *, int, float, int, int)                    
+      0.3       36,324,845      2,644   13,738.6   13,808.5    11,648    15,617        904.7  handleCollisions_kernel(float *, float *, float *, float *, float, float, float, float, float, int) 
+      0.3       34,600,341      2,644   13,086.4   13,664.0     6,688    14,369      1,427.8  histogram_kernel(float *, float *, int *, int)                                                      
+      0.2       31,564,669      2,644   11,938.2   11,936.0    11,008    12,992        238.7  savePrevVelocities_kernel(float *, float *, float *, float *, float *, float *, int)                
+      0.2       29,156,822      2,644   11,027.5    9,504.0     8,032    16,896      2,919.3  integrateParticles_kernel(float *, float *, float *, float *, float, float, int)                    
+      0.2       28,464,718      1,322   21,531.6   21,664.0    17,472    24,192      1,290.5  updateParticleColors_kernel(float *, float *, float *, const float *, const float *, const float *,…
+      0.2       24,774,415      5,288    4,685.0    4,672.0     3,968     5,568        252.3  p2gNormalize_kernel(float *, const float *, int)                                                    
+      0.2       21,638,809      2,644    8,184.1    8,160.0     7,648     9,088        246.8  void cub::CUB_200802_SM_860::DeviceScanKernel<cub::CUB_200802_SM_860::detail::scan::policy_hub<int,…
+      0.1       17,514,133      2,644    6,624.1    6,624.0     6,368     7,040         95.2  restoreSolidCells_kernel(float *, float *, const float *, const float *, const int *, int, int)     
+      0.1       13,436,026      2,644    5,081.7    5,088.0     4,512     5,568        168.7  classifyCellsA_kernel(int *, const float *, int)                                                    
+      0.1        9,765,798      1,322    7,387.1    7,424.0     6,688     8,160        278.5  updateCellColors_kernel(float *, const int *, const float *, float, int)                            
+      0.0        4,858,326        661    7,350.0    7,360.0     6,624     8,128        254.2  carveObstacle_kernel(float *, float *, float *, float, float, float, float, float)                  
+      0.0        4,005,684      2,644    1,515.0    1,504.0     1,440     1,632         28.7  void cub::CUB_200802_SM_860::DeviceScanInitKernel<cub::CUB_200802_SM_860::ScanTileState<int, (bool)…
+      0.0            9,120          1    9,120.0    9,120.0     9,120     9,120          0.0  computeRestDensity_kernel(const float *, const int *, float *, int *, int)                          
 
 [7/8] Executing 'cuda_gpu_mem_time_sum' stats report
 
  Time (%)  Total Time (ns)  Count   Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)            Operation           
  --------  ---------------  ------  --------  --------  --------  --------  -----------  ------------------------------
-     60.3      178,106,443  12,561  14,179.3   2,016.0     1,184    49,600     20,047.8  [CUDA memcpy Device-to-Host]  
-     31.3       92,410,961  18,508   4,993.0   5,248.0     3,840     6,497        814.8  [CUDA memcpy Device-to-Device]
-      8.4       24,853,406   7,940   3,130.2   2,528.0       544     5,024        893.5  [CUDA memset]                 
-      0.1          183,842       5  36,768.4  48,832.0       544    50,657     21,236.1  [CUDA memcpy Host-to-Device]  
+     60.2      177,679,952  12,561  14,145.4   1,985.0     1,184    49,601     20,069.2  [CUDA memcpy Device-to-Host]  
+     31.3       92,474,967  18,508   4,996.5   5,280.0     3,840     6,560        821.8  [CUDA memcpy Device-to-Device]
+      8.4       24,900,938   7,940   3,136.1   2,528.0       992     5,152        898.2  [CUDA memset]                 
+      0.1          183,426       5  36,685.2  48,992.0       544    49,569     21,097.8  [CUDA memcpy Host-to-Device]  
 
 [8/8] Executing 'cuda_gpu_mem_size_sum' stats report
 
@@ -127,7 +127,7 @@ SKIPPED: /home/lynaten/Projects/cuda-flip-fluid-simulator/fluid_timeline_res200.
 Generated:
 	/home/lynaten/Projects/cuda-flip-fluid-simulator/fluid_timeline_res200.nsys-rep
 	/home/lynaten/Projects/cuda-flip-fluid-simulator/fluid_timeline_res200.sqlite
-==PROF== Connected to process 5007 (/home/lynaten/Projects/cuda-flip-fluid-simulator/flip_cuda/flip)
+==PROF== Connected to process 6886 (/home/lynaten/Projects/cuda-flip-fluid-simulator/flip_cuda/flip)
 ==PROF== Profiling "pressureSolve_kernel" - 0 (1/10): 0%....50%....100% - 10 passes
 ==PROF== Profiling "pressureSolve_kernel" - 1 (2/10): 0%....50%....100% - 10 passes
 ==PROF== Profiling "pressureSolve_kernel" - 2 (3/10): 0%....50%....100% - 10 passes
@@ -138,18 +138,18 @@ Generated:
 ==PROF== Profiling "pressureSolve_kernel" - 7 (8/10): 0%....50%....100% - 10 passes
 ==PROF== Profiling "pressureSolve_kernel" - 8 (9/10): 0%....50%....100% - 10 passes
 ==PROF== Profiling "pressureSolve_kernel" - 9 (10/10): 0%....50%....100% - 10 passes
-[BENCHMARK_CUDA_RESULT] res=200 T1=0.332ms T2=3.991ms T3=0.335ms T4=2.244ms T5=0.497ms T6=54.687ms T7=0.662ms T8=0.148ms T9=55.268ms T10=0.729ms T_total=119.839ms particles=76104
-[T10_OVERHEAD] res=200 T10=0.729ms T_total=119.839ms overhead=0.61%
-==PROF== Disconnected from process 5007
-[5007] flip@127.0.0.1
+[BENCHMARK_CUDA_RESULT] res=200 T1=0.347ms T2=3.974ms T3=0.344ms T4=2.363ms T5=0.512ms T6=57.725ms T7=0.684ms T8=0.157ms T9=56.469ms T10=0.731ms T_total=124.253ms particles=76104
+[T10_OVERHEAD] res=200 T10=0.731ms T_total=124.253ms overhead=0.59%
+==PROF== Disconnected from process 6886
+[6886] flip@127.0.0.1
   pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
     Section: Command line profiler metrics
     --------------------------------------------------- ----------- ------------
     Metric Name                                         Metric Unit Metric Value
     --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.64
-    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.41
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        74.45
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.97
+    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.13
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        78.49
     --------------------------------------------------- ----------- ------------
 
     Section: Compute Workload Analysis
@@ -157,7 +157,7 @@ Generated:
     Metric Name          Metric Unit Metric Value
     -------------------- ----------- ------------
     Executed Ipc Active   inst/cycle         0.33
-    Executed Ipc Elapsed  inst/cycle         0.29
+    Executed Ipc Elapsed  inst/cycle         0.28
     Issue Slots Busy               %         8.78
     Issued Ipc Active     inst/cycle         0.35
     SM Busy                        %         8.78
@@ -171,15 +171,15 @@ Generated:
     ---------------------------- ----------- ------------
     Metric Name                  Metric Unit Metric Value
     ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        29.18
-    Mem Busy                               %        45.31
-    Max Bandwidth                          %        45.93
-    L1/TEX Hit Rate                        %        81.88
+    Memory Throughput                Gbyte/s        29.76
+    Mem Busy                               %        44.13
+    Max Bandwidth                          %        45.44
+    L1/TEX Hit Rate                        %        81.71
     L2 Compression Success Rate            %            0
     L2 Compression Ratio                                0
     L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        75.89
-    Mem Pipes Busy                         %        11.41
+    L2 Hit Rate                            %        73.14
+    Mem Pipes Busy                         %        11.13
     ---------------------------- ----------- ------------
 
   pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
@@ -187,23 +187,23 @@ Generated:
     --------------------------------------------------- ----------- ------------
     Metric Name                                         Metric Unit Metric Value
     --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        17.62
-    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.36
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        79.30
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.91
+    sm__throughput.avg.pct_of_peak_sustained_elapsed              %         9.90
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        82.01
     --------------------------------------------------- ----------- ------------
 
     Section: Compute Workload Analysis
     -------------------- ----------- ------------
     Metric Name          Metric Unit Metric Value
     -------------------- ----------- ------------
-    Executed Ipc Active   inst/cycle         0.33
-    Executed Ipc Elapsed  inst/cycle         0.29
-    Issue Slots Busy               %         8.87
-    Issued Ipc Active     inst/cycle         0.35
-    SM Busy                        %         8.87
+    Executed Ipc Active   inst/cycle         0.34
+    Executed Ipc Elapsed  inst/cycle         0.25
+    Issue Slots Busy               %         9.11
+    Issued Ipc Active     inst/cycle         0.36
+    SM Busy                        %         9.11
     -------------------- ----------- ------------
 
-    OPT   Est. Local Speedup: 94.18%                                                                                    
+    OPT   Est. Local Speedup: 94.03%                                                                                    
           All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
           per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
 
@@ -211,15 +211,15 @@ Generated:
     ---------------------------- ----------- ------------
     Metric Name                  Metric Unit Metric Value
     ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        30.90
-    Mem Busy                               %        45.90
-    Max Bandwidth                          %        46.71
-    L1/TEX Hit Rate                        %        81.99
+    Memory Throughput                Gbyte/s        29.64
+    Mem Busy                               %        42.81
+    Max Bandwidth                          %        44.20
+    L1/TEX Hit Rate                        %        81.69
     L2 Compression Success Rate            %            0
     L2 Compression Ratio                                0
     L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        73.19
-    Mem Pipes Busy                         %        11.36
+    L2 Hit Rate                            %        74.54
+    Mem Pipes Busy                         %         9.90
     ---------------------------- ----------- ------------
 
   pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
@@ -227,23 +227,63 @@ Generated:
     --------------------------------------------------- ----------- ------------
     Metric Name                                         Metric Unit Metric Value
     --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.95
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.87
+    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        10.53
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        82.70
+    --------------------------------------------------- ----------- ------------
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         0.36
+    Executed Ipc Elapsed  inst/cycle         0.26
+    Issue Slots Busy               %         9.50
+    Issued Ipc Active     inst/cycle         0.38
+    SM Busy                        %         9.50
+    -------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 93.77%                                                                                    
+          All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
+          per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
+
+    Section: Memory Workload Analysis
+    ---------------------------- ----------- ------------
+    Metric Name                  Metric Unit Metric Value
+    ---------------------------- ----------- ------------
+    Memory Throughput                Gbyte/s        29.56
+    Mem Busy                               %        44.45
+    Max Bandwidth                          %        45.54
+    L1/TEX Hit Rate                        %        81.90
+    L2 Compression Success Rate            %            0
+    L2 Compression Ratio                                0
+    L2 Compression Input Sectors      sector            0
+    L2 Hit Rate                            %        74.54
+    Mem Pipes Busy                         %        10.53
+    ---------------------------- ----------- ------------
+
+  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    Section: Command line profiler metrics
+    --------------------------------------------------- ----------- ------------
+    Metric Name                                         Metric Unit Metric Value
+    --------------------------------------------------- ----------- ------------
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        15.35
     sm__throughput.avg.pct_of_peak_sustained_elapsed              %        10.96
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        77.16
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        81.66
     --------------------------------------------------- ----------- ------------
 
     Section: Compute Workload Analysis
     -------------------- ----------- ------------
     Metric Name          Metric Unit Metric Value
     -------------------- ----------- ------------
-    Executed Ipc Active   inst/cycle         0.35
+    Executed Ipc Active   inst/cycle         0.32
     Executed Ipc Elapsed  inst/cycle         0.28
-    Issue Slots Busy               %         9.23
-    Issued Ipc Active     inst/cycle         0.37
-    SM Busy                        %         9.23
+    Issue Slots Busy               %         8.67
+    Issued Ipc Active     inst/cycle         0.35
+    SM Busy                        %         8.67
     -------------------- ----------- ------------
 
-    OPT   Est. Local Speedup: 93.95%                                                                                    
+    OPT   Est. Local Speedup: 94.32%                                                                                    
           All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
           per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
 
@@ -251,14 +291,14 @@ Generated:
     ---------------------------- ----------- ------------
     Metric Name                  Metric Unit Metric Value
     ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        29.66
-    Mem Busy                               %        43.60
-    Max Bandwidth                          %        45.36
-    L1/TEX Hit Rate                        %        81.68
+    Memory Throughput                Gbyte/s        26.95
+    Mem Busy                               %        44.53
+    Max Bandwidth                          %        42.59
+    L1/TEX Hit Rate                        %        82.17
     L2 Compression Success Rate            %            0
     L2 Compression Ratio                                0
     L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        73.89
+    L2 Hit Rate                            %        72.06
     Mem Pipes Busy                         %        10.96
     ---------------------------- ----------- ------------
 
@@ -267,9 +307,9 @@ Generated:
     --------------------------------------------------- ----------- ------------
     Metric Name                                         Metric Unit Metric Value
     --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        14.85
-    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        10.98
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        79.83
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.59
+    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.48
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        77.85
     --------------------------------------------------- ----------- ------------
 
     Section: Compute Workload Analysis
@@ -277,133 +317,13 @@ Generated:
     Metric Name          Metric Unit Metric Value
     -------------------- ----------- ------------
     Executed Ipc Active   inst/cycle         0.33
-    Executed Ipc Elapsed  inst/cycle         0.28
-    Issue Slots Busy               %         8.95
-    Issued Ipc Active     inst/cycle         0.36
-    SM Busy                        %         8.95
-    -------------------- ----------- ------------
-
-    OPT   Est. Local Speedup: 94.13%                                                                                    
-          All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
-          per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
-
-    Section: Memory Workload Analysis
-    ---------------------------- ----------- ------------
-    Metric Name                  Metric Unit Metric Value
-    ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        26.08
-    Mem Busy                               %        41.80
-    Max Bandwidth                          %        42.82
-    L1/TEX Hit Rate                        %        82.11
-    L2 Compression Success Rate            %            0
-    L2 Compression Ratio                                0
-    L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        73.82
-    Mem Pipes Busy                         %        10.98
-    ---------------------------- ----------- ------------
-
-  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
-    Section: Command line profiler metrics
-    --------------------------------------------------- ----------- ------------
-    Metric Name                                         Metric Unit Metric Value
-    --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.55
-    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.11
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        75.78
-    --------------------------------------------------- ----------- ------------
-
-    Section: Compute Workload Analysis
-    -------------------- ----------- ------------
-    Metric Name          Metric Unit Metric Value
-    -------------------- ----------- ------------
-    Executed Ipc Active   inst/cycle         0.35
-    Executed Ipc Elapsed  inst/cycle         0.28
-    Issue Slots Busy               %         9.37
-    Issued Ipc Active     inst/cycle         0.37
-    SM Busy                        %         9.37
-    -------------------- ----------- ------------
-
-    OPT   Est. Local Speedup: 93.86%                                                                                    
-          All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
-          per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
-
-    Section: Memory Workload Analysis
-    ---------------------------- ----------- ------------
-    Metric Name                  Metric Unit Metric Value
-    ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        29.00
-    Mem Busy                               %        43.04
-    Max Bandwidth                          %        47.43
-    L1/TEX Hit Rate                        %        82.12
-    L2 Compression Success Rate            %            0
-    L2 Compression Ratio                                0
-    L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        77.44
-    Mem Pipes Busy                         %        11.11
-    ---------------------------- ----------- ------------
-
-  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
-    Section: Command line profiler metrics
-    --------------------------------------------------- ----------- ------------
-    Metric Name                                         Metric Unit Metric Value
-    --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.29
-    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        10.92
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        74.01
-    --------------------------------------------------- ----------- ------------
-
-    Section: Compute Workload Analysis
-    -------------------- ----------- ------------
-    Metric Name          Metric Unit Metric Value
-    -------------------- ----------- ------------
-    Executed Ipc Active   inst/cycle         0.34
-    Executed Ipc Elapsed  inst/cycle         0.27
-    Issue Slots Busy               %         9.05
-    Issued Ipc Active     inst/cycle         0.36
-    SM Busy                        %         9.05
-    -------------------- ----------- ------------
-
-    OPT   Est. Local Speedup: 94.06%                                                                                    
-          All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
-          per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
-
-    Section: Memory Workload Analysis
-    ---------------------------- ----------- ------------
-    Metric Name                  Metric Unit Metric Value
-    ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        28.59
-    Mem Busy                               %        43.25
-    Max Bandwidth                          %        43.42
-    L1/TEX Hit Rate                        %        82.28
-    L2 Compression Success Rate            %            0
-    L2 Compression Ratio                                0
-    L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        73.87
-    Mem Pipes Busy                         %        10.92
-    ---------------------------- ----------- ------------
-
-  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
-    Section: Command line profiler metrics
-    --------------------------------------------------- ----------- ------------
-    Metric Name                                         Metric Unit Metric Value
-    --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        15.83
-    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.46
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        74.38
-    --------------------------------------------------- ----------- ------------
-
-    Section: Compute Workload Analysis
-    -------------------- ----------- ------------
-    Metric Name          Metric Unit Metric Value
-    -------------------- ----------- ------------
-    Executed Ipc Active   inst/cycle         0.34
     Executed Ipc Elapsed  inst/cycle         0.29
-    Issue Slots Busy               %         9.05
+    Issue Slots Busy               %         8.91
     Issued Ipc Active     inst/cycle         0.36
-    SM Busy                        %         9.05
+    SM Busy                        %         8.91
     -------------------- ----------- ------------
 
-    OPT   Est. Local Speedup: 94.07%                                                                                    
+    OPT   Est. Local Speedup: 94.16%                                                                                    
           All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
           per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
 
@@ -411,15 +331,15 @@ Generated:
     ---------------------------- ----------- ------------
     Metric Name                  Metric Unit Metric Value
     ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        27.73
-    Mem Busy                               %        44.61
-    Max Bandwidth                          %        44.05
-    L1/TEX Hit Rate                        %        82.00
+    Memory Throughput                Gbyte/s        29.11
+    Mem Busy                               %        42.80
+    Max Bandwidth                          %        43.04
+    L1/TEX Hit Rate                        %        82.07
     L2 Compression Success Rate            %            0
     L2 Compression Ratio                                0
     L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        72.72
-    Mem Pipes Busy                         %        11.46
+    L2 Hit Rate                            %        72.38
+    Mem Pipes Busy                         %        11.48
     ---------------------------- ----------- ------------
 
   pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
@@ -427,9 +347,9 @@ Generated:
     --------------------------------------------------- ----------- ------------
     Metric Name                                         Metric Unit Metric Value
     --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.79
-    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.79
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        76.36
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.94
+    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.92
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        73.62
     --------------------------------------------------- ----------- ------------
 
     Section: Compute Workload Analysis
@@ -438,12 +358,12 @@ Generated:
     -------------------- ----------- ------------
     Executed Ipc Active   inst/cycle         0.34
     Executed Ipc Elapsed  inst/cycle         0.30
-    Issue Slots Busy               %         9.03
-    Issued Ipc Active     inst/cycle         0.36
-    SM Busy                        %         9.03
+    Issue Slots Busy               %         9.20
+    Issued Ipc Active     inst/cycle         0.37
+    SM Busy                        %         9.20
     -------------------- ----------- ------------
 
-    OPT   Est. Local Speedup: 94.08%                                                                                    
+    OPT   Est. Local Speedup: 93.97%                                                                                    
           All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
           per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
 
@@ -451,15 +371,15 @@ Generated:
     ---------------------------- ----------- ------------
     Metric Name                  Metric Unit Metric Value
     ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        29.42
-    Mem Busy                               %        42.93
-    Max Bandwidth                          %        44.35
-    L1/TEX Hit Rate                        %        81.91
+    Memory Throughput                Gbyte/s        29.71
+    Mem Busy                               %        44.27
+    Max Bandwidth                          %        45.40
+    L1/TEX Hit Rate                        %        82.38
     L2 Compression Success Rate            %            0
     L2 Compression Ratio                                0
     L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        71.74
-    Mem Pipes Busy                         %        11.79
+    L2 Hit Rate                            %        73.78
+    Mem Pipes Busy                         %        11.92
     ---------------------------- ----------- ------------
 
   pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
@@ -467,49 +387,9 @@ Generated:
     --------------------------------------------------- ----------- ------------
     Metric Name                                         Metric Unit Metric Value
     --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        17.27
-    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.74
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        78.75
-    --------------------------------------------------- ----------- ------------
-
-    Section: Compute Workload Analysis
-    -------------------- ----------- ------------
-    Metric Name          Metric Unit Metric Value
-    -------------------- ----------- ------------
-    Executed Ipc Active   inst/cycle         0.34
-    Executed Ipc Elapsed  inst/cycle         0.29
-    Issue Slots Busy               %         9.12
-    Issued Ipc Active     inst/cycle         0.36
-    SM Busy                        %         9.12
-    -------------------- ----------- ------------
-
-    OPT   Est. Local Speedup: 94.02%                                                                                    
-          All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
-          per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
-
-    Section: Memory Workload Analysis
-    ---------------------------- ----------- ------------
-    Metric Name                  Metric Unit Metric Value
-    ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        30.27
-    Mem Busy                               %        43.73
-    Max Bandwidth                          %        45.14
-    L1/TEX Hit Rate                        %        82.01
-    L2 Compression Success Rate            %            0
-    L2 Compression Ratio                                0
-    L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        72.43
-    Mem Pipes Busy                         %        11.74
-    ---------------------------- ----------- ------------
-
-  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
-    Section: Command line profiler metrics
-    --------------------------------------------------- ----------- ------------
-    Metric Name                                         Metric Unit Metric Value
-    --------------------------------------------------- ----------- ------------
-    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.00
-    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.19
-    smsp__warps_active.avg.pct_of_peak_sustained_active           %        77.20
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.46
+    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.40
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        76.52
     --------------------------------------------------- ----------- ------------
 
     Section: Compute Workload Analysis
@@ -517,13 +397,13 @@ Generated:
     Metric Name          Metric Unit Metric Value
     -------------------- ----------- ------------
     Executed Ipc Active   inst/cycle         0.35
-    Executed Ipc Elapsed  inst/cycle         0.28
-    Issue Slots Busy               %         9.35
+    Executed Ipc Elapsed  inst/cycle         0.29
+    Issue Slots Busy               %         9.33
     Issued Ipc Active     inst/cycle         0.37
-    SM Busy                        %         9.35
+    SM Busy                        %         9.33
     -------------------- ----------- ------------
 
-    OPT   Est. Local Speedup: 93.87%                                                                                    
+    OPT   Est. Local Speedup: 93.88%                                                                                    
           All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
           per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
 
@@ -531,14 +411,134 @@ Generated:
     ---------------------------- ----------- ------------
     Metric Name                  Metric Unit Metric Value
     ---------------------------- ----------- ------------
-    Memory Throughput                Gbyte/s        28.03
-    Mem Busy                               %        42.75
-    Max Bandwidth                          %        44.61
-    L1/TEX Hit Rate                        %        82.55
+    Memory Throughput                Gbyte/s        28.92
+    Mem Busy                               %        44.92
+    Max Bandwidth                          %        47.77
+    L1/TEX Hit Rate                        %        81.68
     L2 Compression Success Rate            %            0
     L2 Compression Ratio                                0
     L2 Compression Input Sectors      sector            0
-    L2 Hit Rate                            %        72.52
-    Mem Pipes Busy                         %        11.19
+    L2 Hit Rate                            %        75.85
+    Mem Pipes Busy                         %        11.40
+    ---------------------------- ----------- ------------
+
+  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    Section: Command line profiler metrics
+    --------------------------------------------------- ----------- ------------
+    Metric Name                                         Metric Unit Metric Value
+    --------------------------------------------------- ----------- ------------
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        17.23
+    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.64
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        79.92
+    --------------------------------------------------- ----------- ------------
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         0.36
+    Executed Ipc Elapsed  inst/cycle         0.29
+    Issue Slots Busy               %         9.53
+    Issued Ipc Active     inst/cycle         0.38
+    SM Busy                        %         9.53
+    -------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 93.75%                                                                                    
+          All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
+          per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
+
+    Section: Memory Workload Analysis
+    ---------------------------- ----------- ------------
+    Metric Name                  Metric Unit Metric Value
+    ---------------------------- ----------- ------------
+    Memory Throughput                Gbyte/s        30.21
+    Mem Busy                               %        43.94
+    Max Bandwidth                          %        44.92
+    L1/TEX Hit Rate                        %        82.05
+    L2 Compression Success Rate            %            0
+    L2 Compression Ratio                                0
+    L2 Compression Input Sectors      sector            0
+    L2 Hit Rate                            %        72.39
+    Mem Pipes Busy                         %        11.64
+    ---------------------------- ----------- ------------
+
+  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    Section: Command line profiler metrics
+    --------------------------------------------------- ----------- ------------
+    Metric Name                                         Metric Unit Metric Value
+    --------------------------------------------------- ----------- ------------
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        16.79
+    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        10.86
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        76.96
+    --------------------------------------------------- ----------- ------------
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         0.35
+    Executed Ipc Elapsed  inst/cycle         0.27
+    Issue Slots Busy               %         9.29
+    Issued Ipc Active     inst/cycle         0.37
+    SM Busy                        %         9.29
+    -------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 93.9%                                                                                     
+          All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
+          per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
+
+    Section: Memory Workload Analysis
+    ---------------------------- ----------- ------------
+    Metric Name                  Metric Unit Metric Value
+    ---------------------------- ----------- ------------
+    Memory Throughput                Gbyte/s        29.41
+    Mem Busy                               %        41.71
+    Max Bandwidth                          %        45.25
+    L1/TEX Hit Rate                        %        82.40
+    L2 Compression Success Rate            %            0
+    L2 Compression Ratio                                0
+    L2 Compression Input Sectors      sector            0
+    L2 Hit Rate                            %        73.97
+    Mem Pipes Busy                         %        10.86
+    ---------------------------- ----------- ------------
+
+  pressureSolve_kernel(int, float *, float *, float *, const float *, const int *, const float *, float, bool, float) (17, 13, 1)x(16, 16, 1), Context 1, Stream 7, Device 0, CC 8.6
+    Section: Command line profiler metrics
+    --------------------------------------------------- ----------- ------------
+    Metric Name                                         Metric Unit Metric Value
+    --------------------------------------------------- ----------- ------------
+    dram__throughput.avg.pct_of_peak_sustained_elapsed            %        15.42
+    sm__throughput.avg.pct_of_peak_sustained_elapsed              %        11.25
+    smsp__warps_active.avg.pct_of_peak_sustained_active           %        78.29
+    --------------------------------------------------- ----------- ------------
+
+    Section: Compute Workload Analysis
+    -------------------- ----------- ------------
+    Metric Name          Metric Unit Metric Value
+    -------------------- ----------- ------------
+    Executed Ipc Active   inst/cycle         0.34
+    Executed Ipc Elapsed  inst/cycle         0.28
+    Issue Slots Busy               %         9.17
+    Issued Ipc Active     inst/cycle         0.37
+    SM Busy                        %         9.17
+    -------------------- ----------- ------------
+
+    OPT   Est. Local Speedup: 93.99%                                                                                    
+          All compute pipelines are under-utilized. Either this workload is very small or it doesn't issue enough warps 
+          per scheduler. Check the Launch Statistics and Scheduler Statistics sections for further details.             
+
+    Section: Memory Workload Analysis
+    ---------------------------- ----------- ------------
+    Metric Name                  Metric Unit Metric Value
+    ---------------------------- ----------- ------------
+    Memory Throughput                Gbyte/s        27.10
+    Mem Busy                               %        43.02
+    Max Bandwidth                          %        43.60
+    L1/TEX Hit Rate                        %        81.70
+    L2 Compression Success Rate            %            0
+    L2 Compression Ratio                                0
+    L2 Compression Input Sectors      sector            0
+    L2 Hit Rate                            %        72.11
+    Mem Pipes Busy                         %        11.25
     ---------------------------- ----------- ------------
 
